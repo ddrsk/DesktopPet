@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "items": [
+    { "id": "bread", "name": "软面包", "category": "食物", "description": "基础口粮，恢复饱腹度。", "price": 8, "satiety": 16, "mood": 2, "rarity": "普通", "emoji": "🍞" },
+    { "id": "riceball", "name": "饭团", "category": "食物", "description": "小小一个，很顶饿。", "price": 12, "satiety": 24, "mood": 3, "rarity": "普通", "emoji": "🍙" },
+    { "id": "cake", "name": "小蛋糕", "category": "食物", "description": "甜食让心情变好，但会弄脏一点。", "price": 26, "satiety": 22, "mood": 12, "rarity": "少见", "emoji": "🍰" },
+    { "id": "fruit", "name": "水果拼盘", "category": "食物", "description": "补充水分和维生素。", "price": 18, "satiety": 14, "hydration": 10, "mood": 5, "rarity": "普通", "emoji": "🍎" },
+    { "id": "milk", "name": "热牛奶", "category": "饮品", "description": "睡前喝一杯，睡得更香。", "price": 10, "hydration": 26, "mood": 4, "rarity": "普通", "emoji": "🥛" },
+    { "id": "juice", "name": "果汁", "category": "饮品", "description": "甜甜的，恢复不少水分。", "price": 14, "hydration": 30, "mood": 6, "rarity": "普通", "emoji": "🧃" },
+    { "id": "tea", "name": "温茶", "category": "饮品", "description": "安静地喝一杯。", "price": 16, "hydration": 22, "mood": 8, "rarity": "少见", "emoji": "🍵" },
+    { "id": "ball", "name": "小皮球", "category": "玩具", "description": "最喜欢的玩具之一。", "price": 30, "mood": 18, "intimacy": 2, "experience": 10, "rarity": "普通", "emoji": "🎾" },
+    { "id": "stick", "name": "逗猫棒", "category": "玩具", "description": "一看到就忍不住追。", "price": 45, "mood": 25, "intimacy": 4, "experience": 15, "rarity": "少见", "emoji": "🪄" },
+    { "id": "balloon", "name": "小气球", "category": "玩具", "description": "会飘来飘去的奇怪东西。", "price": 22, "mood": 12, "experience": 5, "rarity": "普通", "emoji": "🎈" },
+    { "id": "bed", "name": "小床", "category": "家具", "description": "睡觉时更舒服，体力恢复更快。", "price": 120, "mood": 10, "experience": 20, "rarity": "少见", "emoji": "🛏️" },
+    { "id": "sofa", "name": "迷你沙发", "category": "家具", "description": "休息区的最佳座位。", "price": 160, "mood": 14, "experience": 25, "rarity": "少见", "emoji": "🛋️" },
+    { "id": "rug", "name": "地毯", "category": "家具", "description": "让桌面角落看起来更像家。", "price": 90, "mood": 8, "rarity": "普通", "emoji": "🟫" },
+    { "id": "hat", "name": "小帽子", "category": "服装", "description": "戴上之后意外地合适。", "price": 80, "mood": 10, "experience": 10, "equippable": true, "rarity": "少见", "emoji": "🎩" },
+    { "id": "scarf", "name": "围巾", "category": "服装", "description": "冬天限定，暖洋洋的。", "price": 70, "mood": 9, "equippable": true, "rarity": "普通", "emoji": "🧣" },
+    { "id": "glasses", "name": "圆框眼镜", "category": "服装", "description": "看起来更认真了一点。", "price": 95, "mood": 9, "equippable": true, "rarity": "少见", "emoji": "👓" },
+    { "id": "bell", "name": "小铃铛", "category": "服装", "description": "走路时会轻轻响。", "price": 60, "mood": 7, "equippable": true, "rarity": "普通", "emoji": "🔔" },
+    { "id": "shell", "name": "海边贝壳", "category": "特殊道具", "description": "据说能听见海的声音。", "price": 200, "mood": 20, "intimacy": 6, "experience": 30, "rarity": "稀有", "emoji": "🐚" },
+    { "id": "star", "name": "星星碎片", "category": "特殊道具", "description": "夜里会微微发光。", "price": 260, "mood": 24, "intimacy": 8, "experience": 40, "rarity": "稀有", "emoji": "⭐" },
+    { "id": "festival_gift", "name": "节日礼盒", "category": "特殊道具", "description": "节日限定的惊喜。", "price": 150, "mood": 30, "intimacy": 10, "experience": 50, "rarity": "限定", "emoji": "🎁" },
+    { "id": "skin_mint", "name": "薄荷团子", "category": "皮肤", "description": "清爽的薄荷色绒毛，夏天看着很凉快。", "price": 120, "equippable": true, "rarity": "少见", "emoji": "🌿" },
+    { "id": "skin_sakura", "name": "樱花团子", "category": "皮肤", "description": "被樱花染成粉粉的一团。", "price": 160, "equippable": true, "rarity": "少见", "emoji": "🌸" },
+    { "id": "skin_cocoa", "name": "可可团子", "category": "皮肤", "description": "像一杯热可可，暖暖的。", "price": 200, "equippable": true, "rarity": "稀有", "emoji": "🍫" },
+    { "id": "skin_night", "name": "夜行团子", "category": "皮肤", "description": "夜里会发出淡淡的月光色。", "price": 260, "equippable": true, "rarity": "稀有", "emoji": "🌙" }
+  ]
+}
