@@ -1,0 +1,144 @@
+{
+  "version": "1.0",
+  "decisionIntervalSeconds": 3.0,
+  "randomJitter": 0.35,
+  "repeatPenalty": 0.55,
+  "behaviors": [
+    {
+      "id": "eat",
+      "activity": "Eat",
+      "animation": "eat",
+      "baseWeight": 0.4,
+      "needInfluence": { "Satiety": 4.5 },
+      "cooldownSeconds": 150,
+      "durationSeconds": 3.8
+    },
+    {
+      "id": "drink",
+      "activity": "Drink",
+      "animation": "drink",
+      "baseWeight": 0.3,
+      "needInfluence": { "Hydration": 4.5 },
+      "cooldownSeconds": 150,
+      "durationSeconds": 3.2
+    },
+    {
+      "id": "sleep",
+      "activity": "Sleep",
+      "animation": "sleep",
+      "baseWeight": 0.2,
+      "needInfluence": { "Energy": 4.0 },
+      "personalityInfluence": { "Laziness": 1.2 },
+      "cooldownSeconds": 180,
+      "maxEnergy": 35,
+      "durationSeconds": 1200
+    },
+    {
+      "id": "idle",
+      "activity": "Idle",
+      "animation": "idle",
+      "baseWeight": 1.1,
+      "personalityInfluence": { "Laziness": 0.5 },
+      "cooldownSeconds": 2,
+      "durationSeconds": 0
+    },
+    {
+      "id": "walk",
+      "activity": "Walk",
+      "animation": "walk",
+      "baseWeight": 1.0,
+      "personalityInfluence": { "Activity": 1.5 },
+      "cooldownSeconds": 5,
+      "durationSeconds": 0
+    },
+    {
+      "id": "run",
+      "activity": "Run",
+      "animation": "run",
+      "baseWeight": 0.5,
+      "personalityInfluence": { "Activity": 1.8 },
+      "cooldownSeconds": 40,
+      "maxEnergy": 75,
+      "durationSeconds": 0
+    },
+    {
+      "id": "jump",
+      "activity": "Jump",
+      "animation": "jump",
+      "baseWeight": 0.25,
+      "personalityInfluence": { "Activity": 1.2 },
+      "cooldownSeconds": 60,
+      "durationSeconds": 0
+    },
+    {
+      "id": "play",
+      "activity": "Play",
+      "animation": "play",
+      "baseWeight": 0.35,
+      "personalityInfluence": { "Activity": 0.8, "Sociability": 0.6 },
+      "needInfluence": { "Mood": 1.6 },
+      "cooldownSeconds": 120,
+      "maxEnergy": 80,
+      "durationSeconds": 4.0
+    },
+    {
+      "id": "groom",
+      "activity": "Groom",
+      "animation": "idle",
+      "baseWeight": 0.3,
+      "needInfluence": { "Cleanliness": 2.2 },
+      "personalityInfluence": { "Tidiness": 0.8 },
+      "cooldownSeconds": 200,
+      "durationSeconds": 3
+    },
+    {
+      "id": "look",
+      "activity": "Look",
+      "animation": "idle",
+      "baseWeight": 0.6,
+      "personalityInfluence": { "Curiosity": 1.6 },
+      "requiresMouseNear": true,
+      "cooldownSeconds": 6,
+      "durationSeconds": 2.2
+    },
+    {
+      "id": "approach",
+      "activity": "Walk",
+      "animation": "walk",
+      "baseWeight": 0.4,
+      "personalityInfluence": { "Sociability": 1.4 },
+      "requiresMouseNear": true,
+      "cooldownSeconds": 70,
+      "durationSeconds": 0
+    },
+    {
+      "id": "quiet_company",
+      "activity": "Idle",
+      "animation": "idle",
+      "baseWeight": 1.7,
+      "requiresUserBusy": true,
+      "cooldownSeconds": 15,
+      "durationSeconds": 9
+    },
+    {
+      "id": "lonely",
+      "activity": "Look",
+      "animation": "idle",
+      "baseWeight": 0.45,
+      "minSecondsSinceInteraction": 600,
+      "personalityInfluence": { "Attachment": 1.2 },
+      "cooldownSeconds": 240,
+      "durationSeconds": 4
+    },
+    {
+      "id": "night_rest",
+      "activity": "Sleep",
+      "animation": "sleep",
+      "baseWeight": 1.5,
+      "requiresNight": true,
+      "cooldownSeconds": 600,
+      "maxEnergy": 65,
+      "durationSeconds": 1500
+    }
+  ]
+}
